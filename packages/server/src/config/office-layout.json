@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "tileSize": 32,
+  "gridSize": { "width": 24, "height": 18 },
+  "desks": [
+    { "id": "desk-1",  "position": { "x": 3,  "y": 3  }, "facing": "down" },
+    { "id": "desk-2",  "position": { "x": 6,  "y": 3  }, "facing": "down" },
+    { "id": "desk-3",  "position": { "x": 9,  "y": 3  }, "facing": "down" },
+    { "id": "desk-4",  "position": { "x": 12, "y": 3  }, "facing": "down" },
+    { "id": "desk-5",  "position": { "x": 3,  "y": 7  }, "facing": "down" },
+    { "id": "desk-6",  "position": { "x": 6,  "y": 7  }, "facing": "down" },
+    { "id": "desk-7",  "position": { "x": 9,  "y": 7  }, "facing": "down" },
+    { "id": "desk-8",  "position": { "x": 12, "y": 7  }, "facing": "down" },
+    { "id": "desk-9",  "position": { "x": 3,  "y": 11 }, "facing": "down" },
+    { "id": "desk-10", "position": { "x": 6,  "y": 11 }, "facing": "down" },
+    { "id": "desk-11", "position": { "x": 9,  "y": 11 }, "facing": "down" },
+    { "id": "desk-12", "position": { "x": 12, "y": 11 }, "facing": "down" }
+  ],
+  "meetingRooms": [
+    {
+      "id": "meeting-1",
+      "position": { "x": 17, "y": 2 },
+      "size": { "width": 6, "height": 5 },
+      "capacity": 6,
+      "seats": [
+        { "x": 18, "y": 3 }, { "x": 20, "y": 3 },
+        { "x": 18, "y": 5 }, { "x": 20, "y": 5 },
+        { "x": 17, "y": 4 }, { "x": 21, "y": 4 }
+      ]
+    },
+    {
+      "id": "meeting-2",
+      "position": { "x": 17, "y": 9 },
+      "size": { "width": 6, "height": 5 },
+      "capacity": 6,
+      "seats": [
+        { "x": 18, "y": 10 }, { "x": 20, "y": 10 },
+        { "x": 18, "y": 12 }, { "x": 20, "y": 12 },
+        { "x": 17, "y": 11 }, { "x": 21, "y": 11 }
+      ]
+    }
+  ],
+  "walls": [
+    { "x": 0,  "y": 0, "width": 24, "height": 1 },
+    { "x": 0,  "y": 0, "width": 1,  "height": 18 },
+    { "x": 23, "y": 0, "width": 1,  "height": 18 },
+    { "x": 0,  "y": 17, "width": 24, "height": 1 },
+    { "x": 16, "y": 0, "width": 1,  "height": 8 },
+    { "x": 16, "y": 8, "width": 1,  "height": 10 }
+  ],
+  "furniture": [
+    { "id": "plant-1",      "type": "LARGE_PLANT",  "position": { "x": 1,  "y": 1 } },
+    { "id": "plant-2",      "type": "LARGE_PLANT",  "position": { "x": 15, "y": 1 } },
+    { "id": "bookshelf-1",  "type": "BOOKSHELF",    "position": { "x": 1,  "y": 15 } },
+    { "id": "bookshelf-2",  "type": "BOOKSHELF",    "position": { "x": 3,  "y": 15 } },
+    { "id": "whiteboard-1", "type": "WHITEBOARD",   "position": { "x": 17, "y": 2 } },
+    { "id": "whiteboard-2", "type": "WHITEBOARD",   "position": { "x": 17, "y": 9 } },
+    { "id": "coffee-1",     "type": "COFFEE",       "position": { "x": 14, "y": 15 } },
+    { "id": "bin-1",        "type": "BIN",          "position": { "x": 15, "y": 15 } },
+    { "id": "cactus-1",     "type": "CACTUS",       "position": { "x": 22, "y": 1 } },
+    { "id": "clock-1",      "type": "CLOCK",        "position": { "x": 8,  "y": 1 } }
+  ]
+}
